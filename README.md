@@ -16,7 +16,6 @@
 * [Oyster](https://github.com/colorstackorg/oyster)
 * [Goatola](https://github.com/AlonzoJI/goatola)
 * [StackSense](https://stacksense.xyz/)
-* [Stora](https://www.stora.sh/)
 
 📫 How to reach me:
 * Email: jialonzo21@gmail.com
