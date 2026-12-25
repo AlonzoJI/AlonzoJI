@@ -1,6 +1,6 @@
 ### Hello!
 
-My name is Jared Alonzo and I'm a guy you might have met before. Here's a little about me!
+#### My name is Jared Alonzo and I'm a guy you might have met before. Here's a little about me!
 
 :zap: Education Experience
 * BS in Computer Science & Math at The Ohio State University
